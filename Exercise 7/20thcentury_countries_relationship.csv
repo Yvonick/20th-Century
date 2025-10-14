@@ -1,0 +1,146 @@
+,source,target,value
+0,DR Congo,Panama,4
+1,Bosnia and Herzegovina,DR Congo,3
+2,Bosnia and Herzegovina,France,5
+3,France,Russia,6
+4,Austria,Russia,11
+5,Germany,Russia,22
+6,Czechia,Germany,9
+7,Czechia,Russia,4
+8,Germany,Italy,23
+9,Germany,United States,37
+10,Austria,Germany,10
+11,Czechia,Spain,6
+12,Czechia,United Kingdom,6
+13,France,United Kingdom,32
+14,France,Poland,6
+15,Poland,United Kingdom,5
+16,France,Germany,27
+17,Germany,Poland,28
+18,Estonia,Germany,5
+19,Estonia,Latvia,12
+20,Latvia,Lithuania,6
+21,Lithuania,Poland,6
+22,Finland,Poland,6
+23,Finland,Germany,11
+24,Denmark,Poland,5
+25,Denmark,Norway,12
+26,Norway,Sweden,14
+27,Denmark,Sweden,6
+28,Germany,Sweden,6
+29,Belgium,Germany,5
+30,Belgium,Netherlands,6
+31,Luxembourg,Netherlands,6
+32,Belgium,Luxembourg,5
+33,Belgium,France,6
+34,France,Italy,6
+35,Italy,United Kingdom,10
+36,Germany,United Kingdom,21
+37,Russia,United Kingdom,14
+38,Greece,Russia,5
+39,Albania,Greece,12
+40,Greece,Ukraine,2
+41,Belarus,Ukraine,6
+42,Belarus,Italy,2
+43,Italy,Libya,12
+44,Egypt,Libya,10
+45,Egypt,Italy,5
+46,Egypt,Iraq,5
+47,Iran,Iraq,6
+48,Japan,United States,61
+49,Germany,Japan,29
+50,Japan,Russia,12
+51,Italy,United States,6
+52,United Kingdom,United States,18
+53,Morocco,United Kingdom,5
+54,Algeria,Morocco,6
+55,Algeria,Italy,5
+56,France,Netherlands,1
+57,China,Japan,29
+58,Japan,Thailand,6
+59,Singapore,Thailand,6
+60,Japan,Singapore,6
+61,Japan,Myanmar,12
+62,Myanmar,Papua New Guinea,6
+63,Papua New Guinea,Solomon Islands,6
+64,Philippines,Solomon Islands,5
+65,Philippines,United States,12
+66,Australia,Japan,23
+67,Japan,Solomon Islands,11
+68,Japan,Papua New Guinea,11
+69,India,Japan,12
+70,China,Myanmar,6
+71,Russia,United States,12
+72,China,France,6
+73,China,India,17
+74,India,Pakistan,18
+75,Israel,Pakistan,6
+76,Israel,South Africa,12
+77,Israel,Libya,8
+78,Iran,Libya,10
+79,Iran,United States,4
+80,Marshall Islands,United States,6
+81,Germany,Marshall Islands,5
+82,France,Japan,4
+83,India,Papua New Guinea,3
+84,Bangladesh,Pakistan,6
+85,Bangladesh,United States,5
+86,China,Philippines,10
+87,China,Laos,6
+88,Cambodia,Laos,6
+89,Cambodia,Kenya,6
+90,Ghana,Kenya,6
+91,Ghana,Seychelles,5
+92,Portugal,Seychelles,5
+93,Nigeria,Portugal,4
+94,Nigeria,South Sudan,6
+95,Bangladesh,South Sudan,6
+96,Bangladesh,Poland,1
+97,Latvia,Poland,6
+98,Estonia,Lithuania,6
+99,Finland,Lithuania,6
+100,Finland,Romania,6
+101,Albania,Romania,5
+102,Albania,Bulgaria,6
+103,Bulgaria,Poland,6
+104,Poland,Romania,6
+105,Czechia,Romania,6
+106,Czechia,Hungary,6
+107,Hungary,Mongolia,5
+108,China,Mongolia,6
+109,China,North Korea,12
+110,Cuba,North Korea,6
+111,Cuba,Vietnam,16
+112,China,Cuba,5
+113,North Korea,United States,6
+114,South Korea,United States,16
+115,Japan,South Korea,5
+116,Japan,North Korea,5
+117,North Korea,South Korea,6
+118,Canada,United States,6
+119,Australia,Canada,6
+120,Australia,United Kingdom,6
+121,South Korea,United Kingdom,5
+122,South Korea,Vietnam,12
+123,Cambodia,United States,2
+124,Cambodia,Vietnam,10
+125,Cuba,United States,14
+126,India,South Africa,5
+127,Rwanda,South Africa,5
+128,North Korea,Rwanda,4
+129,Norway,United Kingdom,4
+130,Germany,Norway,10
+131,Greece,Italy,5
+132,Greece,United Kingdom,4
+133,Italy,Japan,6
+134,Japan,Philippines,1
+135,Australia,Philippines,5
+136,Pakistan,Philippines,1
+137,China,Kenya,4
+138,France,Kenya,3
+139,Moldova,Romania,6
+140,Romania,Russia,6
+141,Benin,North Korea,4
+142,India,Lebanon,2
+143,India,Singapore,5
+144,North Korea,Singapore,5
